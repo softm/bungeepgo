@@ -1,4 +1,4 @@
-# 태벗태권도 PGO 홍보 사이트
+# 태빛태권도 PGO 홍보 사이트
 
 정적 HTML/CSS/JS만 사용하는 홍보 사이트입니다. 공개 페이지는 `index.html`, 파트너 전용 자료실은 `private/index.html`에 분리했습니다.
 
